@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_legallymail_log_user,legallymail.log.user,model_legallymail_log,base.group_user,1,1,1,1
+access_legallymail_send_wizard_user,legallymail.send.wizard.user,model_legallymail_send_wizard,base.group_user,1,1,1,1
+access_legallymail_template_user,legallymail.template.user,model_legallymail_template,base.group_user,1,1,1,1

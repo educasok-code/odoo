@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_legallymail_root" name="LegallyMail" sequence="50" web_icon="legallymail_odoo,static/description/icon.png"/>
+
+    <menuitem id="menu_legallymail_log" name="Certified Emails" parent="menu_legallymail_root" action="action_legallymail_log" sequence="10"/>
+    <menuitem id="menu_legallymail_send_wizard" name="Send New" parent="menu_legallymail_root" action="action_legallymail_send_wizard" sequence="20"/>
+    <menuitem id="menu_legallymail_templates" name="Templates" parent="menu_legallymail_root" action="action_legallymail_template" sequence="30"/>
+    <menuitem id="menu_legallymail_settings" name="Settings" parent="menu_legallymail_root" action="action_legallymail_config" sequence="40"/>
+</odoo>
